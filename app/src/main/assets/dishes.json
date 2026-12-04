@@ -1,0 +1,379 @@
+[
+  {
+    "id": "yakisoba-noodles",
+    "name": "Yakisoba Fried Noodles",
+    "subtitle": "Wok-seared wheat noodles, crisp cabbage & tare glaze",
+    "description": "Classic Japanese street-style stir-fried yakisoba noodles tossed in savory-sweet Worcestershire glaze with pickled ginger and scallions.",
+    "priceLabel": "$14.50",
+    "caloriesLabel": "620 kcal",
+    "modelAssetPath": "models/dish.glb",
+    "defaultDiameterCm": 26,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "Ceramic",
+    "supportsPlateColor": true,
+    "portions": [
+      {
+        "id": "small",
+        "label": "Small",
+        "diameterCm": 20
+      },
+      {
+        "id": "regular",
+        "label": "Regular",
+        "diameterCm": 26
+      },
+      {
+        "id": "large",
+        "label": "Large",
+        "diameterCm": 32
+      }
+    ]
+  },
+  {
+    "id": "carrot-cake",
+    "name": "Spiced Carrot Cake",
+    "subtitle": "Cinnamon walnut crumb with whipped cream-cheese frosting",
+    "description": "Moist spiced carrot cake studded with toasted walnuts and finished with silky vanilla cream-cheese icing.",
+    "priceLabel": "$9.50",
+    "caloriesLabel": "430 kcal",
+    "modelAssetPath": "models/carrot_cake.glb",
+    "defaultDiameterCm": 22,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      {
+        "id": "small",
+        "label": "Small",
+        "diameterCm": 16
+      },
+      {
+        "id": "regular",
+        "label": "Regular",
+        "diameterCm": 22
+      },
+      {
+        "id": "large",
+        "label": "Large",
+        "diameterCm": 28
+      }
+    ]
+  },
+  {
+    "id": "french-croissant",
+    "name": "Artisan Butter Croissant",
+    "subtitle": "Flaky golden-baked laminated French pastry",
+    "description": "Hand-laminated cultured butter croissant baked fresh every morning for crisp, airy golden layers.",
+    "priceLabel": "$5.50",
+    "caloriesLabel": "310 kcal",
+    "modelAssetPath": "models/croissant.glb",
+    "defaultDiameterCm": 17,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      {
+        "id": "mini",
+        "label": "Mini",
+        "diameterCm": 13
+      },
+      {
+        "id": "regular",
+        "label": "Regular",
+        "diameterCm": 17
+      },
+      {
+        "id": "jumbo",
+        "label": "Jumbo",
+        "diameterCm": 21
+      }
+    ]
+  },
+  {
+    "id": "chocolate-glazed-donut",
+    "name": "Chocolate Glazed Donut",
+    "subtitle": "Rich dark cocoa glaze on airy yeast-raised ring",
+    "description": "Soft yeast-raised donut dipped in glossy Belgian dark chocolate glaze.",
+    "priceLabel": "$4.00",
+    "caloriesLabel": "320 kcal",
+    "modelAssetPath": "models/donut_chocolate.glb",
+    "defaultDiameterCm": 10,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "mini", "label": "Mini", "diameterCm": 8 },
+      { "id": "regular", "label": "Regular", "diameterCm": 10 },
+      { "id": "jumbo", "label": "Jumbo", "diameterCm": 13 }
+    ]
+  },
+  {
+    "id": "old-fashioned-donut",
+    "name": "Old-Fashioned Cake Donut",
+    "subtitle": "Crisp golden buttermilk crinkle & tender cake crumb",
+    "description": "Traditional buttermilk cake donut with signature cracked crust and vanilla-sugar finish.",
+    "priceLabel": "$3.75",
+    "caloriesLabel": "310 kcal",
+    "modelAssetPath": "models/donut_old_fashioned.glb",
+    "defaultDiameterCm": 10,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "mini", "label": "Mini", "diameterCm": 8 },
+      { "id": "regular", "label": "Regular", "diameterCm": 10 },
+      { "id": "jumbo", "label": "Jumbo", "diameterCm": 13 }
+    ]
+  },
+  {
+    "id": "classic-plain-donut",
+    "name": "Classic Glazed Donut",
+    "subtitle": "Light & pillowy golden-fried signature ring",
+    "description": "Our classic melt-in-your-mouth yeast donut fried golden and lightly glazed.",
+    "priceLabel": "$3.25",
+    "caloriesLabel": "260 kcal",
+    "modelAssetPath": "models/donut_plain.glb",
+    "defaultDiameterCm": 10,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "mini", "label": "Mini", "diameterCm": 8 },
+      { "id": "regular", "label": "Regular", "diameterCm": 10 },
+      { "id": "jumbo", "label": "Jumbo", "diameterCm": 13 }
+    ]
+  },
+  {
+    "id": "strawberry-frosted-donut",
+    "name": "Strawberry Frosted Donut",
+    "subtitle": "Sweet berry icing over a fluffy bakery donut",
+    "description": "Freshly fried yeast donut crowned with smooth strawberry icing.",
+    "priceLabel": "$4.00",
+    "caloriesLabel": "300 kcal",
+    "modelAssetPath": "models/donut_strawberry.glb",
+    "defaultDiameterCm": 10,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "mini", "label": "Mini", "diameterCm": 8 },
+      { "id": "regular", "label": "Regular", "diameterCm": 10 },
+      { "id": "jumbo", "label": "Jumbo", "diameterCm": 13 }
+    ]
+  },
+  {
+    "id": "sugar-dusted-donut",
+    "name": "Sugar-Dusted Donut",
+    "subtitle": "Warm brioche ring tossed in fine crystal sugar",
+    "description": "Golden fried donut coated all over in sparkling fine baker's sugar.",
+    "priceLabel": "$3.50",
+    "caloriesLabel": "280 kcal",
+    "modelAssetPath": "models/donut_sugar.glb",
+    "defaultDiameterCm": 10,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "mini", "label": "Mini", "diameterCm": 8 },
+      { "id": "regular", "label": "Regular", "diameterCm": 10 },
+      { "id": "jumbo", "label": "Jumbo", "diameterCm": 13 }
+    ]
+  },
+  {
+    "id": "glazed-twist-donut",
+    "name": "Glazed Twist Donut",
+    "subtitle": "Braided sweet dough with crisp caramelized glaze",
+    "description": "Hand-twisted double-strand pastry fried until golden and brushed with honey glaze.",
+    "priceLabel": "$4.25",
+    "caloriesLabel": "340 kcal",
+    "modelAssetPath": "models/donut_twist.glb",
+    "defaultDiameterCm": 14,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "mini", "label": "Mini", "diameterCm": 11 },
+      { "id": "regular", "label": "Regular", "diameterCm": 14 },
+      { "id": "jumbo", "label": "Jumbo", "diameterCm": 17 }
+    ]
+  },
+  {
+    "id": "margherita-pizza",
+    "name": "Wood-Fired Margherita Pizza",
+    "subtitle": "San Marzano tomato, fior di latte & fresh basil",
+    "description": "Neapolitan wood-fired crust topped with crushed tomatoes, fresh mozzarella, and sweet basil leaves.",
+    "priceLabel": "$16.50",
+    "caloriesLabel": "820 kcal",
+    "modelAssetPath": "models/pizza_margherita.glb",
+    "defaultDiameterCm": 30,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "personal", "label": "Personal", "diameterCm": 22 },
+      { "id": "regular", "label": "Regular", "diameterCm": 30 },
+      { "id": "family", "label": "Family", "diameterCm": 36 }
+    ]
+  },
+  {
+    "id": "pepperoni-pizza",
+    "name": "Classic Pepperoni Pizza",
+    "subtitle": "Crispy cupped pepperoni, mozzarella & oregano",
+    "description": "Stone-baked pizza loaded with spiced beef-pork pepperoni slices and melted mozzarella.",
+    "priceLabel": "$18.00",
+    "caloriesLabel": "960 kcal",
+    "modelAssetPath": "models/pizza_pepperoni.glb",
+    "defaultDiameterCm": 30,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "personal", "label": "Personal", "diameterCm": 22 },
+      { "id": "regular", "label": "Regular", "diameterCm": 30 },
+      { "id": "family", "label": "Family", "diameterCm": 36 }
+    ]
+  },
+  {
+    "id": "quattro-formaggi-pizza",
+    "name": "Quattro Formaggi Pizza",
+    "subtitle": "Mozzarella, gorgonzola, fontina & aged parmigiano",
+    "description": "Four-cheese artisanal pizza with rich creamy gorgonzola, fontina, mozzarella, and nutty parmesan.",
+    "priceLabel": "$18.50",
+    "caloriesLabel": "940 kcal",
+    "modelAssetPath": "models/pizza_quattro_formaggi.glb",
+    "defaultDiameterCm": 30,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "personal", "label": "Personal", "diameterCm": 22 },
+      { "id": "regular", "label": "Regular", "diameterCm": 30 },
+      { "id": "family", "label": "Family", "diameterCm": 36 }
+    ]
+  },
+  {
+    "id": "seafood-pizza",
+    "name": "Mediterranean Seafood Pizza",
+    "subtitle": "Garlic shrimp, calamari, mussels & herbs",
+    "description": "Coastal wood-fired pizza finished with tender shrimp, mussels, calamari rings, and herb oil.",
+    "priceLabel": "$21.00",
+    "caloriesLabel": "880 kcal",
+    "modelAssetPath": "models/pizza_seafood.glb",
+    "defaultDiameterCm": 30,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "personal", "label": "Personal", "diameterCm": 22 },
+      { "id": "regular", "label": "Regular", "diameterCm": 30 },
+      { "id": "family", "label": "Family", "diameterCm": 36 }
+    ]
+  },
+  {
+    "id": "pepperoni-pizza-slice",
+    "name": "NY Pepperoni Pizza Slice",
+    "subtitle": "Foldable crisp-bottom slice with charred pepperoni",
+    "description": "Generous New York-style single slice with blistered crust, tangy tomato sauce, and crispy pepperoni.",
+    "priceLabel": "$5.00",
+    "caloriesLabel": "310 kcal",
+    "modelAssetPath": "models/pizza_slice.glb",
+    "defaultDiameterCm": 16,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "regular", "label": "Regular", "diameterCm": 16 },
+      { "id": "jumbo", "label": "Jumbo", "diameterCm": 22 }
+    ]
+  },
+  {
+    "id": "kitsune-udon",
+    "name": "Kitsune Udon",
+    "subtitle": "Thick wheat udon, sweet simmered aburaage & dashi",
+    "description": "Chewy hand-cut udon noodles in clear kelp-bonito dashi broth topped with sweet braised tofu pouch and scallions.",
+    "priceLabel": "$13.50",
+    "caloriesLabel": "510 kcal",
+    "modelAssetPath": "models/kitsune_udon.glb",
+    "defaultDiameterCm": 18,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "small", "label": "Small", "diameterCm": 15 },
+      { "id": "regular", "label": "Regular", "diameterCm": 18 },
+      { "id": "large", "label": "Large", "diameterCm": 22 }
+    ]
+  },
+  {
+    "id": "kake-udon",
+    "name": "Kake Udon",
+    "subtitle": "Clear savory dashi broth, kamaboko & scallions",
+    "description": "Purist hot udon bowl featuring plump wheat noodles, steamed pink-and-white fishcake, and aromatic green onions.",
+    "priceLabel": "$11.50",
+    "caloriesLabel": "440 kcal",
+    "modelAssetPath": "models/kake_udon.glb",
+    "defaultDiameterCm": 18,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "small", "label": "Small", "diameterCm": 15 },
+      { "id": "regular", "label": "Regular", "diameterCm": 18 },
+      { "id": "large", "label": "Large", "diameterCm": 22 }
+    ]
+  },
+  {
+    "id": "tsukimi-soba",
+    "name": "Tsukimi Soba",
+    "subtitle": "Buckwheat soba in hot tsuyu with poached egg & nori",
+    "description": "Earthy buckwheat noodles in dark soy-mirin broth crowned with a silky moon-viewing egg and toasted nori.",
+    "priceLabel": "$13.00",
+    "caloriesLabel": "470 kcal",
+    "modelAssetPath": "models/tsukimi_soba.glb",
+    "defaultDiameterCm": 18,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "small", "label": "Small", "diameterCm": 15 },
+      { "id": "regular", "label": "Regular", "diameterCm": 18 },
+      { "id": "large", "label": "Large", "diameterCm": 22 }
+    ]
+  },
+  {
+    "id": "tempura-soba",
+    "name": "Shrimp Tempura Soba",
+    "subtitle": "Crispy golden ebi tempura over hot buckwheat soba",
+    "description": "Crisp battered prawn tempura served over steaming buckwheat soba noodles and scallions in savory broth.",
+    "priceLabel": "$16.00",
+    "caloriesLabel": "610 kcal",
+    "modelAssetPath": "models/tempura_soba.glb",
+    "defaultDiameterCm": 18,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "small", "label": "Small", "diameterCm": 15 },
+      { "id": "regular", "label": "Regular", "diameterCm": 18 },
+      { "id": "large", "label": "Large", "diameterCm": 22 }
+    ]
+  },
+  {
+    "id": "zaru-soba",
+    "name": "Chilled Zaru Soba",
+    "subtitle": "Cold buckwheat noodles on bamboo tray with dipping tsuyu",
+    "description": "Refreshing chilled soba noodles garnished with shredded nori on a slatted bamboo zaru tray alongside dipping sauce.",
+    "priceLabel": "$12.50",
+    "caloriesLabel": "420 kcal",
+    "modelAssetPath": "models/zaru_soba.glb",
+    "defaultDiameterCm": 28,
+    "defaultRotationYDeg": 0.0,
+    "ceramicMaterialKeyword": "",
+    "supportsPlateColor": false,
+    "portions": [
+      { "id": "regular", "label": "Regular", "diameterCm": 24 },
+      { "id": "large", "label": "Large", "diameterCm": 28 },
+      { "id": "deluxe", "label": "Deluxe", "diameterCm": 32 }
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Gradle & Kotlin caches/outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+*/build/
+.cxx/
+.externalNativeBuild/
+captures/
+out/
+bin/
+gen/
+
+# Local configuration & signing secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Android Studio / IntelliJ IDE files
+.idea/
+*.iml
+.navigation/
+
+# OS & log files
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*~
+
+# iOS generated artifacts & converted USDZ bundle
+ios/ARFoodDemo.xcodeproj/
+ios/ARFoodDemo/Resources/Models/
+ios/ARFoodDemo/Resources/dishes.json
+ios/build/
+ios/DerivedData/
+*.ipa
+*.xcarchive
+
+# 3D models (distributed separately via models.zip)
+*.glb
+models.zip
